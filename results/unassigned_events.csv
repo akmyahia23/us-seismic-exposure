@@ -1,0 +1,316 @@
+time,latitude,longitude,mag,place,query_region
+1975-07-08T09:37:27.300Z,29.459,-113.346,6.5,"80 km SW of La Libertad, Mexico",conterminous
+1975-07-17T18:24:44.710Z,31.812,-115.733,5.19,"70km SW of Alberto Oviedo Mota, B.C., MX",conterminous
+1975-07-28T15:26:17.900Z,25.38,-109.622,5.2,"52 km SW of Campo Pesquero el Colorado, Mexico",conterminous
+1975-09-13T02:38:33.700Z,30.891,-116.115,5.0,"7 km NW of Camalú, Mexico",conterminous
+1975-09-13T02:55:26.100Z,30.868,-116.277,5.1,"Baja California, Mexico",conterminous
+1975-09-24T17:19:37.200Z,25.154,-109.259,5.7,"53 km SSW of Topolobampo, Mexico",conterminous
+1976-05-16T08:35:14.800Z,48.8,-123.356,5.1,"10 km ESE of Salt Spring Island, Canada",conterminous
+1976-12-07T12:59:48.720Z,31.553,-114.543,5.45,"83km SSE of Estacion Coahuila, B.C., MX",conterminous
+1976-12-11T23:08:27.700Z,25.892,-110.279,5.2,"94 km W of Las Grullas Margen Derecha, Mexico",conterminous
+1976-12-15T17:50:20.400Z,29.947,-113.364,5.0,"65 km W of La Libertad, Mexico",conterminous
+1977-11-21T02:50:03.400Z,29.269,-112.97,5.6,"76 km SSW of La Libertad, Mexico",conterminous
+1978-03-24T00:42:36.300Z,29.801,-67.4,6.1,North Atlantic Ocean,conterminous
+1978-05-05T21:03:15.770Z,32.2641667,-115.3096667,5.03,"14km WNW of Alberto Oviedo Mota, B.C., MX",conterminous
+1978-05-30T11:15:41.000Z,24.807,-109.056,5.0,"82 km SSW of El Huitusi, Mexico",conterminous
+1978-11-26T07:44:02.300Z,27.989,-111.511,5.4,"46 km W of San Carlos, Mexico",conterminous
+1978-11-29T14:37:40.300Z,30.177,-113.956,5.4,"125 km WNW of La Libertad, Mexico",conterminous
+1978-12-10T06:39:55.300Z,25.607,-109.643,5.3,"36 km WSW of Campo Pesquero el Colorado, Mexico",conterminous
+1979-02-22T22:53:18.900Z,27.696,-112.374,5.3,"40 km NNW of Santa Rosalía, Mexico",conterminous
+1979-03-23T17:21:55.400Z,26.74,-110.806,5.6,"76 km SSW of Bahía de Lobos, Mexico",conterminous
+1979-10-15T23:16:53.910Z,32.6673333,-115.3591667,6.4,"The 1979 Imperial Valley Earthquake, California-Baja California",conterminous
+1980-06-09T03:28:19.140Z,32.1998333,-115.1221667,6.3,"5km SE of Alberto Oviedo Mota, B.C., MX",conterminous
+1980-06-13T01:04:36.300Z,26.094,-109.894,5.0,"58 km WNW of El Aguajito, Mexico",conterminous
+1980-08-29T08:57:55.200Z,30.211,-113.212,5.0,"60 km WNW of La Libertad, Mexico",conterminous
+1980-08-30T04:17:22.400Z,29.603,-113.483,5.2,"83 km WSW of La Libertad, Mexico",conterminous
+1980-09-21T02:11:33.700Z,29.694,-113.576,5.2,"88 km WSW of La Libertad, Mexico",conterminous
+1982-01-09T16:36:42.930Z,47.023,-66.648,5.1,"87 km W of Miramichi, Canada",conterminous
+1982-02-02T09:28:33.730Z,25.828,-109.508,5.2,"17 km WSW of Las Grullas Margen Derecha, Mexico",conterminous
+1982-02-07T19:18:17.210Z,29.035,-113.053,5.6,"95 km NE of San Luis, Mexico",conterminous
+1982-02-20T21:50:55.320Z,24.855,-108.787,5.1,"66 km SSW of El Progreso, Mexico",conterminous
+1982-03-31T21:02:20.000Z,47.0,-66.6,5.0,"83 km W of Miramichi, Canada",conterminous
+1984-02-10T16:51:20.890Z,28.271,-112.144,6.0,"64 km SSW of Bahía de Kino, Mexico",conterminous
+1984-06-27T20:12:43.380Z,29.918,-114.06,5.2,"132 km W of La Libertad, Mexico",conterminous
+1984-09-06T20:34:25.490Z,30.614,-113.966,5.4,"88 km SSW of Puerto Peñasco, Mexico",conterminous
+1984-10-09T23:02:28.820Z,24.886,-109.01,5.6,"72 km SSW of El Huitusi, Mexico",conterminous
+1984-10-25T08:15:45.620Z,26.22,-110.291,5.2,"85 km SW of Etchoropo, Mexico",conterminous
+1984-10-25T08:18:12.690Z,26.182,-110.276,5.2,"87 km SW of Etchoropo, Mexico",conterminous
+1986-04-27T16:14:29.100Z,30.518,-113.885,5.0,"94 km SSW of Puerto Peñasco, Mexico",conterminous
+1986-09-05T14:22:09.110Z,28.124,-111.396,5.0,"39 km WNW of San Carlos, Mexico",conterminous
+1987-02-07T03:45:14.850Z,32.388,-115.305,5.38,"11km WNW of Delta, B.C., MX",conterminous
+1988-01-25T13:17:51.170Z,31.7451667,-115.6963333,5.49,"73km SW of Alberto Oviedo Mota, B.C., MX",conterminous
+1988-02-12T05:23:56.470Z,30.105,-113.896,5.8,"118 km W of La Libertad, Mexico",conterminous
+1988-02-12T05:50:46.940Z,29.857,-114.091,5.1,"135 km W of La Libertad, Mexico",conterminous
+1988-06-18T22:49:42.370Z,26.856,-110.996,6.7,"76 km SW of Bahía de Lobos, Mexico",conterminous
+1988-08-31T16:45:17.220Z,31.822,-115.775,5.25,"73km SW of Alberto Oviedo Mota, B.C., MX",conterminous
+1988-11-25T23:46:04.500Z,48.117,-71.183,5.9,"33 km S of Jonquière, Canada",conterminous
+1989-10-22T01:42:05.630Z,26.28,-110.328,5.1,"83 km SW of Etchoropo, Mexico",conterminous
+1989-10-22T02:10:57.500Z,26.304,-110.377,5.3,"86 km SW of Etchoropo, Mexico",conterminous
+1989-11-26T19:00:59.830Z,25.892,-110.076,5.6,"74 km W of Las Grullas Margen Derecha, Mexico",conterminous
+1990-01-13T20:05:10.390Z,27.602,-115.091,5.1,"21 km WSW of Bahía Tortugas, Mexico",conterminous
+1990-03-16T15:52:42.630Z,24.897,-109.035,6.1,"72 km SSW of El Huitusi, Mexico",conterminous
+1991-02-14T16:37:22.260Z,29.681,-113.858,5.4,"115 km WSW of La Libertad, Mexico",conterminous
+1991-12-03T17:54:36.380Z,31.759,-115.822,5.32,"71km E of Maneadero, B.C., MX",conterminous
+1991-12-26T00:04:58.930Z,25.275,-109.707,5.3,"66 km SW of Campo Pesquero el Colorado, Mexico",conterminous
+1991-12-26T00:22:18.420Z,25.307,-109.693,5.6,"62 km SW of Campo Pesquero el Colorado, Mexico",conterminous
+1991-12-26T00:25:37.210Z,24.969,-109.833,5.2,"101 km SSW of Campo Pesquero el Colorado, Mexico",conterminous
+1992-05-22T14:09:31.180Z,27.359,-115.019,5.3,"38 km SSW of Bahía Tortugas, Mexico",conterminous
+1992-05-25T19:01:12.620Z,26.31,-110.435,5.1,"90 km SW of Pozo Dulce, Mexico",conterminous
+1992-05-25T20:40:30.990Z,26.214,-110.493,5.2,"88 km ENE of Loreto, Mexico",conterminous
+1992-10-03T07:37:25.780Z,27.51,-111.364,5.2,"58 km SSW of San Carlos, Mexico",conterminous
+1993-03-05T08:20:55.370Z,28.71,-113.122,5.7,"68 km ENE of San Luis, Mexico",conterminous
+1994-03-18T02:20:18.750Z,24.788,-109.109,5.7,"86 km SSW of El Huitusi, Mexico",conterminous
+1994-03-23T02:59:14.460Z,31.736,-116.195,5.27,"35km E of Maneadero, B.C., MX",conterminous
+1994-05-12T00:22:23.000Z,25.068,-109.294,5.6,"63 km SSW of Topolobampo, Mexico",conterminous
+1994-10-03T14:00:48.630Z,32.066,-114.948,5.2,"5 km NE of Ejido Doctor Alberto Oviedo Mota (El Indiviso), Mexico",conterminous
+1994-10-27T09:14:35.130Z,25.704,-109.632,5.1,"32 km W of Campo Pesquero el Colorado, Mexico",conterminous
+1995-06-30T11:58:56.880Z,24.688,-110.228,6.2,"60 km N of La Paz, Mexico",conterminous
+1995-08-28T10:46:12.060Z,26.092,-110.284,6.6,"95 km SW of Etchoropo, Mexico",conterminous
+1996-03-19T15:31:36.440Z,25.006,-109.329,5.8,"71 km SSW of Topolobampo, Mexico",conterminous
+1996-09-03T17:01:54.210Z,26.192,-110.524,5.2,"84 km ENE of Loreto, Mexico",conterminous
+1996-10-01T19:09:03.370Z,26.475,-110.862,5.5,"70 km NE of Loreto, Mexico",conterminous
+1997-02-10T20:17:25.360Z,24.719,-109.152,5.0,"95 km SSW of El Huitusi, Mexico",conterminous
+1997-07-28T10:08:53.050Z,25.35,-109.642,5.4,"55 km SW of Campo Pesquero el Colorado, Mexico",conterminous
+1997-11-26T15:38:54.920Z,29.7,-113.881,5.4,"117 km WSW of La Libertad, Mexico",conterminous
+1998-06-11T23:09:10.900Z,24.904,-109.405,5.3,"84 km SSW of Topolobampo, Mexico",conterminous
+1998-07-09T06:33:26.220Z,31.639,-118.585,5.0,"165 km WSW of Rosarito, Mexico",conterminous
+1999-10-08T17:37:46.400Z,25.093,-109.519,5.2,"73 km SW of Topolobampo, Mexico",conterminous
+2000-03-24T04:23:45.750Z,27.551,-111.303,5.6,"51 km SSW of San Carlos, Mexico",conterminous
+2001-01-18T01:40:50.250Z,26.074,-110.315,5.3,"99 km SW of Etchoropo, Mexico",conterminous
+2001-12-08T23:36:10.110Z,31.9976667,-115.0016667,5.7,"22km S of Estacion Coahuila, B.C., MX",conterminous
+2002-01-12T08:26:52.900Z,28.279,-69.566,5.4,off the east coast of the United States,conterminous
+2002-02-22T19:32:41.750Z,32.3188333,-115.3215,5.7,"13km WSW of Delta, B.C., MX",conterminous
+2003-03-12T23:41:32.920Z,26.556,-110.587,6.4,"87 km SW of Paredón Colorado, Mexico",conterminous
+2003-04-15T08:21:17.720Z,25.031,-109.429,5.5,"73 km SSW of Topolobampo, Mexico",conterminous
+2003-11-12T04:54:56.420Z,28.967,-113.219,5.6,"78 km NE of San Luis, Mexico",conterminous
+2004-02-09T01:24:40.630Z,24.897,-112.393,5.5,"31 km WNW of Puerto San Carlos, Mexico",conterminous
+2004-02-09T09:03:47.430Z,24.814,-112.51,5.4,"41 km W of Puerto San Carlos, Mexico",conterminous
+2004-08-30T05:35:16.150Z,29.519,-116.554,5.2,"100 km SW of El Rosario de Arriba, Mexico",conterminous
+2004-09-24T14:43:11.370Z,28.565,-112.725,5.9,"81 km WSW of Bahía de Kino, Mexico",conterminous
+2005-02-22T19:15:49.910Z,25.669,-109.97,5.6,"66 km W of Campo Pesquero el Colorado, Mexico",conterminous
+2005-04-27T00:32:59.020Z,30.253,-114.132,5.1,"109 km SE of San Felipe, Mexico",conterminous
+2006-01-04T01:05:08.770Z,27.959,-112.143,5.2,"69 km N of Santa Rosalía, Mexico",conterminous
+2006-01-04T08:32:32.400Z,28.164,-112.117,6.6,"75 km SSW of Bahía de Kino, Mexico",conterminous
+2006-05-01T21:04:42.600Z,30.199,-114.332,5.1,"103 km SSE of San Felipe, Mexico",conterminous
+2006-05-24T04:20:26.010Z,32.3066667,-115.2278333,5.37,"6km SSW of Delta, B.C., MX",conterminous
+2006-05-28T14:02:54.470Z,26.779,-111.089,5.2,"88 km NNE of Loreto, Mexico",conterminous
+2006-05-28T14:18:02.710Z,26.698,-111.227,5.1,"76 km N of Loreto, Mexico",conterminous
+2006-07-30T01:20:59.250Z,26.864,-111.209,5.9,"76 km E of Mulegé, Mexico",conterminous
+2006-09-10T14:56:08.160Z,26.319,-86.606,5.9,Gulf of America,conterminous
+2006-11-29T14:34:02.630Z,26.728,-114.161,5.0,"47 km SSE of Bahía Asunción, Mexico",conterminous
+2006-12-06T14:09:58.810Z,27.593,-111.295,5.0,"47 km SSW of San Carlos, Mexico",conterminous
+2007-02-23T07:12:18.230Z,25.955,-110.522,5.2,"83 km E of Loreto, Mexico",conterminous
+2007-02-23T07:30:12.140Z,25.988,-110.495,5.2,"85 km E of Loreto, Mexico",conterminous
+2007-02-25T01:18:33.670Z,26.002,-110.461,5.2,"88 km E of Loreto, Mexico",conterminous
+2007-02-25T15:00:41.150Z,26.146,-110.421,5.9,"94 km E of Loreto, Mexico",conterminous
+2007-02-25T15:03:49.140Z,26.029,-110.613,5.2,"73 km E of Loreto, Mexico",conterminous
+2007-02-27T20:08:09.040Z,25.981,-110.46,5.0,"89 km E of Loreto, Mexico",conterminous
+2007-03-13T02:59:04.400Z,26.261,-110.537,6.0,"85 km ENE of Loreto, Mexico",conterminous
+2007-03-28T13:21:37.140Z,25.423,-109.707,5.2,"54 km SW of Campo Pesquero el Colorado, Mexico",conterminous
+2007-03-28T14:28:54.710Z,25.497,-109.633,5.3,"43 km SW of Campo Pesquero el Colorado, Mexico",conterminous
+2007-07-17T04:13:48.260Z,24.55,-109.089,5.3,"109 km SSW of El Progreso, Mexico",conterminous
+2007-09-01T19:14:22.640Z,24.902,-109.689,6.1,"100 km SW of Topolobampo, Mexico",conterminous
+2007-09-01T23:35:26.070Z,24.502,-109.915,5.0,"55 km NE of La Paz, Mexico",conterminous
+2007-09-02T11:04:46.550Z,24.615,-109.824,5.2,"71 km NE of La Paz, Mexico",conterminous
+2007-09-10T00:20:18.410Z,24.772,-109.732,5.1,"90 km NE of La Paz, Mexico",conterminous
+2008-02-09T07:12:04.550Z,32.3595,-115.2773333,5.1,"8km W of Delta, B.C., MX",conterminous
+2008-02-11T18:29:30.530Z,32.3271667,-115.2568333,5.1,"7km WSW of Delta, B.C., MX",conterminous
+2008-02-19T19:00:31.300Z,29.199,-114.505,5.0,"112 km NW of San Luis, Mexico",conterminous
+2008-02-19T20:24:27.920Z,29.785,-114.063,5.1,"133 km W of La Libertad, Mexico",conterminous
+2008-02-19T22:41:29.660Z,32.4325,-115.313,5.01,"14km NW of Delta, B.C., MX",conterminous
+2008-08-07T02:18:13.830Z,26.64,-111.0,5.5,"77 km NNE of Loreto, Mexico",conterminous
+2009-07-03T09:57:01.560Z,25.389,-109.687,5.3,"55 km SW of Campo Pesquero el Colorado, Mexico",conterminous
+2009-07-03T11:00:14.630Z,25.131,-109.754,6.0,"82 km SSW of Campo Pesquero el Colorado, Mexico",conterminous
+2009-07-03T20:30:35.400Z,25.226,-109.76,5.2,"74 km SW of Campo Pesquero el Colorado, Mexico",conterminous
+2009-07-12T03:01:14.390Z,25.043,-106.679,5.1,"16 km WSW of Canelas, Mexico",conterminous
+2009-08-03T17:55:22.710Z,28.904,-112.997,5.5,"90 km NE of San Luis, Mexico",conterminous
+2009-08-03T17:59:56.170Z,29.039,-112.903,6.9,"96 km WNW of Bahía de Kino, Mexico",conterminous
+2009-08-03T18:40:50.100Z,29.31,-113.728,6.2,"97 km N of San Luis, Mexico",conterminous
+2009-08-05T09:13:12.300Z,29.615,-113.789,5.8,"111 km WSW of La Libertad, Mexico",conterminous
+2009-09-13T07:06:22.390Z,29.446,-113.599,5.0,"101 km WSW of La Libertad, Mexico",conterminous
+2009-09-19T22:55:17.840Z,32.3706667,-115.2611667,5.08,"7km WNW of Delta, B.C., MX",conterminous
+2009-12-13T16:59:12.630Z,26.291,-110.559,5.1,"84 km ENE of Loreto, Mexico",conterminous
+2009-12-30T18:48:57.330Z,32.464,-115.1891667,5.8,"12km N of Delta, B.C., MX",conterminous
+2010-04-04T22:40:42.360Z,32.2861667,-115.2953333,7.2,"The 2010 Sierra El Mayor, B.C., Mexico Earthquake",conterminous
+2010-04-04T22:43:00.430Z,32.4533333,-115.632,5.26,"15km SSW of Progreso, B.C., MX",conterminous
+2010-04-04T22:50:17.120Z,32.0986667,-115.0481667,5.7,"12km SSW of Estacion Coahuila, B.C., MX",conterminous
+2010-04-04T23:15:14.240Z,32.3,-115.2595,5.43,"9km SW of Delta, B.C., MX",conterminous
+2010-04-04T23:25:07.190Z,32.2661667,-115.2925,5.38,"12km WNW of Alberto Oviedo Mota, B.C., MX",conterminous
+2010-04-05T00:07:07.920Z,31.9788333,-115.1341667,5.22,"27km SSW of Estacion Coahuila, B.C., MX",conterminous
+2010-04-08T16:44:25.010Z,32.1646667,-115.2683333,5.29,"12km SW of Alberto Oviedo Mota, B.C., MX",conterminous
+2010-06-23T17:41:42.700Z,45.8835,-75.475,5.35,"29 km NNE of Val-des-Monts, Canada",conterminous
+2010-09-15T07:50:07.130Z,29.787,-114.141,5.3,"140 km W of La Libertad, Mexico",conterminous
+2010-10-20T04:09:42.820Z,24.54,-109.098,5.9,"111 km SSW of El Progreso, Mexico",conterminous
+2010-10-21T17:53:13.570Z,24.696,-109.156,6.7,"97 km SSW of El Huitusi, Mexico",conterminous
+2010-10-21T17:59:00.640Z,24.752,-109.26,5.3,"96 km SSW of Topolobampo, Mexico",conterminous
+2010-10-25T10:06:14.480Z,24.587,-109.2,5.1,"110 km SSW of El Huitusi, Mexico",conterminous
+2010-12-04T23:56:23.590Z,25.433,-109.904,5.0,"69 km WSW of Campo Pesquero el Colorado, Mexico",conterminous
+2011-01-03T18:11:20.680Z,25.912,-110.558,5.0,"79 km E of Loreto, Mexico",conterminous
+2011-01-12T02:38:13.600Z,27.01,-111.414,5.0,"57 km ENE of Mulegé, Mexico",conterminous
+2011-02-18T17:47:35.770Z,32.047,-115.0621667,5.09,"17km SSW of Estacion Coahuila, B.C., MX",conterminous
+2011-03-12T13:25:59.840Z,25.209,-109.82,5.6,"79 km SW of Campo Pesquero el Colorado, Mexico",conterminous
+2011-03-12T14:11:03.020Z,25.317,-109.738,5.4,"64 km SW of Campo Pesquero el Colorado, Mexico",conterminous
+2011-03-12T17:13:00.590Z,25.379,-109.695,5.2,"56 km SW of Campo Pesquero el Colorado, Mexico",conterminous
+2011-03-12T20:16:56.320Z,25.331,-109.465,5.0,"49 km SSW of Campo Pesquero el Colorado, Mexico",conterminous
+2011-03-13T08:35:32.750Z,25.33,-109.521,5.0,"51 km SSW of Campo Pesquero el Colorado, Mexico",conterminous
+2011-04-20T18:21:44.420Z,27.424,-111.367,5.0,"67 km SSW of San Carlos, Mexico",conterminous
+2011-04-26T21:10:25.610Z,27.463,-111.533,5.3,"73 km SW of San Carlos, Mexico",conterminous
+2011-04-29T22:31:58.310Z,28.738,-113.125,5.2,"69 km ENE of San Luis, Mexico",conterminous
+2011-05-24T19:01:42.590Z,27.585,-111.563,5.1,"65 km SW of San Carlos, Mexico",conterminous
+2011-07-26T17:44:20.380Z,25.101,-109.525,6.0,"73 km SW of Topolobampo, Mexico",conterminous
+2011-07-26T19:40:27.590Z,24.957,-109.533,5.1,"86 km SW of Topolobampo, Mexico",conterminous
+2011-12-04T15:35:37.860Z,26.006,-111.811,5.2,"46 km W of Loreto, Mexico",conterminous
+2012-04-12T07:06:00.570Z,28.837,-113.027,6.0,"83 km ENE of San Luis, Mexico",conterminous
+2012-04-12T07:15:48.500Z,28.696,-113.104,7.0,"69 km ENE of San Luis, Mexico",conterminous
+2012-08-27T05:23:20.340Z,30.551,-113.89,5.2,"91 km SSW of Puerto Peñasco, Mexico",conterminous
+2012-08-27T23:16:00.510Z,30.545,-113.909,5.2,"92 km SSW of Puerto Peñasco, Mexico",conterminous
+2012-09-25T23:45:24.940Z,24.666,-110.173,6.3,"59 km NNE of La Paz, Mexico",conterminous
+2012-10-08T06:26:23.020Z,25.127,-109.574,5.9,"74 km SW of Topolobampo, Mexico",conterminous
+2013-01-13T16:28:26.220Z,25.891,-110.103,5.7,"76 km W of Las Grullas Margen Derecha, Mexico",conterminous
+2013-01-13T17:50:13.000Z,25.773,-110.126,5.4,"79 km W of Las Grullas Margen Derecha, Mexico",conterminous
+2013-05-17T13:43:24.440Z,45.7568333,-76.3533333,5.06,"20 km NNE of Shawville, Canada",conterminous
+2013-09-21T12:16:12.170Z,27.8013,-105.6794,5.4,"19 km WSW of Naica, Mexico",conterminous
+2013-10-19T17:54:54.700Z,26.0913,-110.3209,6.6,"98 km SW of Etchoropo, Mexico",conterminous
+2013-12-23T16:45:49.310Z,25.7194,-66.6056,5.2,North Atlantic Ocean,conterminous
+2014-03-22T00:58:09.440Z,30.44,-114.0633,5.3,"98 km SE of San Felipe, Mexico",conterminous
+2014-08-10T18:46:17.970Z,27.6814,-111.6319,5.5,"65 km WSW of San Carlos, Mexico",conterminous
+2014-09-15T18:27:20.610Z,30.4209,-114.2749,5.4,"86 km SE of San Felipe, Mexico",conterminous
+2015-09-13T07:40:36.570Z,24.9056,-109.6985,5.3,"100 km SW of Topolobampo, Mexico",conterminous
+2015-09-13T07:57:33.460Z,24.8094,-109.5138,5.6,"99 km SSW of Topolobampo, Mexico",conterminous
+2015-09-13T08:14:08.560Z,24.913,-109.6226,6.7,"95 km SW of Topolobampo, Mexico",conterminous
+2015-09-13T08:27:12.440Z,24.9529,-109.7119,5.2,Gulf of California,conterminous
+2016-03-28T00:03:41.190Z,30.2219,-114.2783,5.1,"103 km SSE of San Felipe, Mexico",conterminous
+2016-03-28T00:12:54.690Z,30.2073,-114.3078,5.5,"103 km SSE of San Felipe, Mexico",conterminous
+2016-10-13T03:55:12.520Z,25.476,-109.7346,5.3,"52 km SW of Campo Pesquero el Colorado, Mexico",conterminous
+2017-03-29T15:15:23.470Z,25.7127,-110.0237,5.7,"71 km WSW of Las Grullas Margen Derecha, Mexico",conterminous
+2018-01-19T16:17:44.720Z,26.6862,-111.0785,6.3,"79 km NNE of Loreto, Mexico",conterminous
+2019-01-17T12:56:37.110Z,29.6356,-114.1301,5.3,"138 km NNW of San Luis, Mexico",conterminous
+2019-04-06T21:01:41.937Z,30.8278,-114.0297,5.2,"71 km SW of Puerto Peñasco, Mexico",conterminous
+2019-07-04T17:33:49.000Z,35.7053333,-117.5038333,6.4,Ridgecrest Earthquake Sequence,conterminous
+2019-07-06T03:19:53.040Z,35.7695,-117.5993333,7.1,Ridgecrest Earthquake Sequence,conterminous
+2020-03-07T03:52:03.180Z,31.6893333,-114.5405,5.49,"71km SE of Estacion Coahuila, B.C., MX",conterminous
+2020-05-15T11:03:27.176Z,38.1689,-117.8497,6.5,"Monte Cristo Range, NV Earthquake",conterminous
+2020-08-17T15:30:33.530Z,31.5366667,-115.6613333,5.12,"88km ESE of Maneadero, B.C., MX",conterminous
+2020-09-24T23:01:30.369Z,27.1573,-111.4068,5.3,"64 km ENE of Mulegé, Mexico",conterminous
+2021-07-31T15:39:20.854Z,27.5909,-111.497,5.5,"60 km SW of San Carlos, Mexico",conterminous
+2021-07-31T21:19:12.817Z,30.4525,-109.12,5.2,"17 km W of Bavispe, Mexico",conterminous
+2021-12-04T08:11:27.426Z,24.9689,-109.2818,5.1,"73 km SSW of Topolobampo, Mexico",conterminous
+2021-12-14T02:31:32.038Z,24.807,-109.2209,5.1,"89 km S of Topolobampo, Mexico",conterminous
+2022-01-21T21:26:35.964Z,26.7675,-110.8671,5.3,"76 km SSW of Bahía de Lobos, Mexico",conterminous
+2022-06-18T04:51:29.788Z,30.0817,-113.7212,5.2,"101 km W of La Libertad, Mexico",conterminous
+2022-06-18T05:00:44.328Z,30.1501,-113.7326,5.1,"103 km WNW of La Libertad, Mexico",conterminous
+2022-06-18T05:03:14.121Z,30.0788,-113.8135,5.1,"109 km W of La Libertad, Mexico",conterminous
+2022-08-06T16:08:22.126Z,27.6656,-111.6466,5.2,"67 km WSW of San Carlos, Mexico",conterminous
+2022-09-28T01:18:24.523Z,26.9509,-111.4476,5.4,"53 km E of Mulegé, Mexico",conterminous
+2022-11-04T10:02:46.346Z,28.1573,-112.3106,6.1,"82 km SSW of Bahía de Kino, Mexico",conterminous
+2022-11-22T16:39:05.789Z,30.7936,-116.3907,6.2,"28 km SW of Las Brisas, Mexico",conterminous
+2023-05-11T23:19:41.990Z,40.2041667,-121.1095,5.48,Lake Almanor Earthquake,conterminous
+2024-01-24T01:48:31.029Z,26.1,-111.0477,5.0,"31 km ENE of Loreto, Mexico",conterminous
+2024-02-08T20:01:44.491Z,26.1803,-110.7543,5.1,"62 km ENE of Loreto, Mexico",conterminous
+2024-02-08T22:35:59.158Z,26.0178,-110.773,5.0,"57 km E of Loreto, Mexico",conterminous
+2024-02-15T06:38:55.302Z,26.1836,-110.6858,5.1,"68 km ENE of Loreto, Mexico",conterminous
+2024-04-17T01:45:14.861Z,26.1567,-110.4997,5.0,"86 km E of Loreto, Mexico",conterminous
+2024-04-18T07:39:39.658Z,26.2783,-110.56,5.2,"84 km ENE of Loreto, Mexico",conterminous
+2024-04-18T15:12:30.391Z,25.7087,-110.7948,5.6,"64 km ESE of Loreto, Mexico",conterminous
+2024-07-03T11:44:27.126Z,26.6717,-111.0789,5.3,"77 km NNE of Loreto, Mexico",conterminous
+2024-10-14T09:18:51.176Z,28.7509,-112.8022,5.0,"84 km W of Bahía de Kino, Mexico",conterminous
+2025-11-07T12:04:30.070Z,27.9293,-111.8864,5.6,"75 km NNE of Santa Rosalía, Mexico",conterminous
+1975-05-23T15:12:33.200Z,51.343,-131.236,5.6,"Haida Gwaii Region, Canada",alaska
+1975-06-14T20:50:25.700Z,71.912,-132.94,5.3,Beaufort Sea,alaska
+1975-06-25T05:44:06.800Z,64.852,-133.506,5.1,"295 km SSE of Fort McPherson, Canada",alaska
+1976-02-19T04:55:41.900Z,66.366,-135.702,5.0,"124 km SSW of Fort McPherson, Canada",alaska
+1976-02-23T15:14:16.000Z,51.471,-130.442,6.0,"254 km WNW of Port McNeill, Canada",alaska
+1978-01-13T08:25:31.600Z,52.748,-132.08,5.0,"209 km SSW of Prince Rupert, Canada",alaska
+1978-07-11T02:55:01.600Z,52.765,-132.104,5.4,"209 km SSW of Prince Rupert, Canada",alaska
+1979-06-21T17:03:17.500Z,51.323,-130.315,5.2,"241 km WNW of Port McNeill, Canada",alaska
+1984-06-24T21:33:09.550Z,51.187,-130.361,5.8,"239 km WNW of Port McNeill, Canada",alaska
+1986-10-19T18:30:57.210Z,63.887,-178.727,5.4,"132 km NE of Beringovskiy, Russia",alaska
+1989-09-18T21:16:28.210Z,66.779,-136.028,5.1,"88 km SSW of Fort McPherson, Canada",alaska
+1990-01-12T22:17:05.900Z,53.896,-131.424,5.3,"85 km WSW of Prince Rupert, Canada",alaska
+1990-02-03T09:54:55.630Z,51.125,-130.238,5.5,"229 km WNW of Port McNeill, Canada",alaska
+1991-01-05T16:21:03.480Z,65.505,-134.11,5.1,"218 km S of Fort McPherson, Canada",alaska
+1991-02-21T01:55:10.680Z,58.447,-175.415,5.0,Bering Sea,alaska
+1991-02-21T02:35:34.050Z,58.427,-175.45,6.7,Bering Sea,alaska
+1991-09-14T10:25:01.300Z,61.384,-140.005,5.0,"151 km WNW of Haines Junction, Canada",alaska
+1992-04-07T00:42:17.350Z,51.152,-130.337,5.2,"237 km WNW of Port McNeill, Canada",alaska
+1992-04-23T05:40:11.360Z,51.486,-130.907,5.6,"285 km WNW of Port McNeill, Canada",alaska
+1993-08-03T07:19:59.580Z,51.188,-130.797,6.0,"269 km WNW of Port McNeill, Canada",alaska
+1993-08-03T13:03:57.900Z,51.297,-130.74,5.2,"268 km WNW of Port McNeill, Canada",alaska
+1995-06-12T17:23:58.040Z,60.953,-138.42,5.1,"Southern Yukon Territory, Canada",alaska
+1995-06-21T20:24:14.690Z,51.104,-130.518,5.4,"248 km WNW of Port McNeill, Canada",alaska
+1996-08-09T18:45:44.920Z,65.086,-169.983,5.2,"73 km SE of Lavrentiya, Russia",alaska
+1996-10-24T19:31:53.930Z,66.986,-173.229,6.1,"179 km NNW of Lorino, Russia",alaska
+1996-10-24T21:57:37.240Z,67.081,-173.309,5.0,"190 km NNW of Lorino, Russia",alaska
+1996-10-25T00:04:16.490Z,67.014,-173.232,5.0,"181 km NNW of Lorino, Russia",alaska
+1996-11-03T23:24:30.560Z,64.812,-170.481,5.2,"89 km SSE of Lavrentiya, Russia",alaska
+1997-02-05T19:29:04.170Z,51.783,-131.068,5.2,"286 km S of Prince Rupert, Canada",alaska
+1997-03-24T06:56:13.670Z,67.075,-173.412,5.1,"191 km NNW of Lorino, Russia",alaska
+2000-04-30T10:13:02.890Z,51.011,-130.381,5.5,"236 km W of Port McNeill, Canada",alaska
+2001-02-05T03:49:06.980Z,64.433,-131.149,5.4,"Southern Yukon Territory, Canada",alaska
+2001-03-09T07:10:21.000Z,64.22,-130.92,5.1,"227 km WSW of Norman Wells, Canada",alaska
+2001-10-12T05:02:34.000Z,52.63,-132.2,6.1,"225 km SSW of Prince Rupert, Canada",alaska
+2002-02-20T03:17:14.000Z,51.13,-131.1,5.1,"288 km W of Port McNeill, Canada",alaska
+2002-11-03T01:49:25.000Z,51.31,-131.12,5.6,"294 km WNW of Port McNeill, Canada",alaska
+2005-02-07T06:23:32.000Z,51.24,-131.15,5.0,"294 km WNW of Port McNeill, Canada",alaska
+2005-06-09T14:00:49.900Z,51.554,-131.125,5.8,"Haida Gwaii Region, Canada",alaska
+2005-09-24T07:54:56.000Z,64.47,-134.36,5.1,"250 km E of Dawson City, Canada",alaska
+2006-03-05T10:42:15.530Z,64.911,-129.18,5.6,"117 km WSW of Norman Wells, Canada",alaska
+2006-06-20T10:02:07.780Z,51.582,-130.473,5.6,"261 km WNW of Port McNeill, Canada",alaska
+2007-12-12T23:39:59.790Z,52.102,-131.554,5.8,"259 km SSW of Prince Rupert, Canada",alaska
+2008-01-05T10:39:14.290Z,51.324,-130.39,5.7,"246 km WNW of Port McNeill, Canada",alaska
+2008-01-05T11:01:06.110Z,51.254,-130.746,6.6,"267 km WNW of Port McNeill, Canada",alaska
+2008-01-05T11:44:48.170Z,51.163,-130.542,6.4,"251 km WNW of Port McNeill, Canada",alaska
+2008-01-05T12:00:17.900Z,51.502,-131.095,5.0,"298 km WNW of Port McNeill, Canada",alaska
+2008-01-06T00:20:32.760Z,51.51,-131.158,5.4,"Haida Gwaii Region, Canada",alaska
+2008-01-09T14:40:00.960Z,51.649,-131.183,6.1,"Haida Gwaii Region, Canada",alaska
+2008-01-17T19:46:41.540Z,68.143,-136.604,5.0,"106 km NW of Fort McPherson, Canada",alaska
+2008-09-20T05:16:10.570Z,63.588,-129.029,5.2,"216 km SSW of Norman Wells, Canada",alaska
+2009-03-27T02:58:38.980Z,61.012,-138.414,5.0,"56 km WNW of Haines Junction, Canada",alaska
+2009-11-17T15:30:47.440Z,52.123,-131.395,6.6,"254 km SSW of Prince Rupert, Canada",alaska
+2009-11-17T15:37:42.290Z,52.102,-131.572,5.8,"260 km SSW of Prince Rupert, Canada",alaska
+2010-04-30T23:11:43.100Z,60.473,-177.877,6.5,Bering Sea,alaska
+2010-04-30T23:16:28.640Z,60.478,-177.65,6.3,Bering Sea,alaska
+2010-07-24T17:13:24.850Z,60.31,-177.546,5.2,Bering Sea,alaska
+2011-08-18T15:37:40.400Z,51.747,-130.717,5.1,"284 km WNW of Port McNeill, Canada",alaska
+2012-01-13T19:46:04.820Z,51.076,-130.72,5.2,"261 km W of Port McNeill, Canada",alaska
+2012-03-26T09:30:18.740Z,66.363,-174.648,5.3,"164 km NW of Lorino, Russia",alaska
+2012-10-28T03:04:08.820Z,52.788,-132.101,7.8,"206 km SW of Prince Rupert, Canada",alaska
+2012-10-28T03:52:20.480Z,52.576,-131.962,5.5,"222 km SSW of Prince Rupert, Canada",alaska
+2012-10-28T04:25:28.510Z,52.624,-132.49,5.2,"236 km SW of Prince Rupert, Canada",alaska
+2012-10-28T04:26:45.870Z,52.735,-132.395,5.1,"223 km SW of Prince Rupert, Canada",alaska
+2012-10-28T04:41:02.600Z,52.549,-132.299,5.3,"236 km SSW of Prince Rupert, Canada",alaska
+2012-10-28T06:16:52.140Z,52.335,-131.36,5.2,"230 km SSW of Prince Rupert, Canada",alaska
+2012-10-28T07:25:21.510Z,52.319,-131.561,5.2,"237 km SSW of Prince Rupert, Canada",alaska
+2012-10-28T09:17:27.700Z,52.243,-132.01,5.3,"256 km SSW of Prince Rupert, Canada",alaska
+2012-10-28T10:45:48.000Z,52.482,-132.517,5.1,"250 km SW of Prince Rupert, Canada",alaska
+2012-10-28T11:27:45.670Z,52.448,-132.134,5.2,"240 km SSW of Prince Rupert, Canada",alaska
+2012-10-28T11:53:18.000Z,52.36,-132.371,5.1,"256 km SSW of Prince Rupert, Canada",alaska
+2012-10-28T13:09:14.330Z,52.434,-131.868,5.1,"233 km SSW of Prince Rupert, Canada",alaska
+2012-10-28T18:54:20.830Z,52.674,-132.602,6.3,"237 km SW of Prince Rupert, Canada",alaska
+2012-10-28T18:57:31.300Z,52.472,-132.374,5.2,"246 km SSW of Prince Rupert, Canada",alaska
+2012-10-28T19:03:21.850Z,52.834,-132.667,5.4,"226 km SW of Prince Rupert, Canada",alaska
+2012-10-28T19:09:53.900Z,52.294,-132.082,5.6,"Haida Gwaii, Canada",alaska
+2012-10-28T19:16:50.760Z,52.647,-132.478,5.2,"234 km SW of Prince Rupert, Canada",alaska
+2012-10-29T01:49:01.620Z,52.522,-132.037,5.0,"229 km SSW of Prince Rupert, Canada",alaska
+2012-10-29T11:07:15.000Z,51.952,-131.182,5.0,"269 km SSW of Prince Rupert, Canada",alaska
+2012-10-30T02:49:02.270Z,52.365,-131.902,6.2,"241 km SSW of Prince Rupert, Canada",alaska
+2012-10-30T02:55:08.000Z,52.222,-132.117,5.3,"261 km SSW of Prince Rupert, Canada",alaska
+2012-10-30T04:40:15.380Z,52.195,-131.801,5.0,"255 km SSW of Prince Rupert, Canada",alaska
+2012-10-30T14:10:59.000Z,52.299,-132.227,5.1,"257 km SSW of Prince Rupert, Canada",alaska
+2012-11-01T03:16:01.500Z,52.55,-132.024,5.2,"226 km SSW of Prince Rupert, Canada",alaska
+2012-11-02T08:19:54.790Z,52.126,-132.337,5.0,"278 km SSW of Prince Rupert, Canada",alaska
+2012-11-04T12:27:32.000Z,52.214,-132.557,5.1,"277 km SSW of Prince Rupert, Canada",alaska
+2012-11-13T04:55:45.000Z,52.705,-132.033,5.1,"212 km SSW of Prince Rupert, Canada",alaska
+2013-09-03T20:19:06.340Z,51.244,-130.3971,6.1,"243 km WNW of Port McNeill, Canada",alaska
+2013-09-03T21:25:16.510Z,51.2548,-130.2999,5.1,"237 km WNW of Port McNeill, Canada",alaska
+2013-09-03T22:29:31.110Z,51.3277,-130.2195,5.5,"234 km WNW of Port McNeill, Canada",alaska
+2013-09-04T00:23:11.290Z,51.1832,-130.2245,6.0,"230 km WNW of Port McNeill, Canada",alaska
+2015-04-24T13:56:15.180Z,51.6148,-130.7714,6.2,"282 km WNW of Port McNeill, Canada",alaska
+2017-12-22T08:00:13.010Z,65.4814,-134.0834,5.0,"221 km S of Fort McPherson, Canada",alaska
+2019-07-04T04:30:44.424Z,51.2369,-130.5005,6.2,"250 km WNW of Port McNeill, Canada",alaska
+2019-07-05T12:58:27.988Z,51.3441,-130.5744,5.6,"258 km WNW of Port McNeill, Canada",alaska
+2022-06-04T23:59:10.007Z,51.6137,-131.4027,5.1,"Haida Gwaii Region, Canada",alaska
+2024-05-06T11:11:57.375Z,68.0292,-177.6346,5.3,"201 km NNE of Egvekinot, Russia",alaska
+2024-09-15T22:22:48.018Z,51.6088,-130.6121,6.5,"271 km WNW of Port McNeill, Canada",alaska
+2025-10-25T06:34:01.147Z,71.6491,-131.7601,5.3,Beaufort Sea,alaska
+2025-12-06T20:41:49.288Z,60.3127,-139.5412,7.0,2025 Hubbard Glacier Earthquake,alaska
